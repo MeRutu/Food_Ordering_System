@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Order Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">🍔 Food Ordering Website</h1>
+
+    <div class="menu">
+
+        <!-- Food Item 1 -->
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h2>Burger</h2>
+            <p>₹100</p>
+            <button onclick="addToCart('Burger')">Add to Cart</button>
+        </div>
+
+        <!-- Food Item 2 -->
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h2>Pizza</h2>
+            <p>₹200</p>
+            <button onclick="addToCart('Pizza')">Add to Cart</button>
+        </div>
+
+        <!-- Food Item 3 -->
+        <div class="card">
+            <img src="https://via.placeholder.com/150">
+            <h2>Pasta</h2>
+            <p>₹150</p>
+            <button onclick="addToCart('Pasta')">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- Cart Section -->
+    <div class="cart">
+        <h2>🛒 Cart</h2>
+        <ul id="cart-items"></ul>
+        <button onclick="placeOrder()">Order Now</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
